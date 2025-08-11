@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced HTML5 Page with Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+        }
+        header, nav, main, footer {
+            padding: 20px;
+            margin: auto;
+            max-width: 900px;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+        }
+        h1, h2, h3 {
+            margin-top: 1em;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #999;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #eee;
+        }
+        form {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        fieldset {
+            border: 1px solid #ccc;
+            margin-bottom: 15px;
+            padding: 10px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input, select, textarea, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 4px;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>HTML5 Advanced Elements and Form </h1>
+    <p>Showcasing lists, tables, media, and native HTML5 form validation</p>
+</header>
+
+<main>
+    <!-- Lists Section -->
+    <section>
+        <h2>Top 3 Favorite Programming Languages</h2>
+        <ol>
+            <li>JavaScript
+                <ul>
+                    <li>Popular for web development</li>
+                    <li>Works both on frontend and backend</li>
+                </ul>
+            </li>
+            <li>Python
+                <ul>
+                    <li>Great for data science</li>
+                    <li>Easy to learn</li>
+                </ul>
+            </li>
+            <li>Java
+                <ul>
+                    <li>Widely used in enterprise applications</li>
+                    <li>Strong performance and scalability</li>
+                </ul>
+            </li>
+        </ol>
+    </section>
+
+    <!-- Table Section -->
+    <section>
+        <h2>Weekly Study Schedule</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Topic</th>
+                    <th>Hours</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Monday</td>
+                    <td>HTML & CSS</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>Tuesday</td>
+                    <td>JavaScript Basics</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                    <td>Responsive Design</td>
+                    <td>2</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Media Section -->
+    <section>
+        <h2>HTML5 Media Example</h2>
+        <figure>
+            <img src="https://via.placeholder.com/600x300" alt="Placeholder image" width="100%">
+            <figcaption>Sample image demonstrating semantic <code>&lt;figure&gt;</code> and <code>&lt;figcaption&gt;</code></figcaption>
+        </figure>
+        <audio controls>
+            <source src="sample-audio.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        <video controls width="100%">
+            <source src="sample-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <!-- Form Section -->
+    <section>
+        <h2>Registration Form</h2>
+        <form action="#" method="post" novalidate>
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required minlength="3">
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+
+                <label for="gender">Gender:</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Account Details</legend>
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" placeholder="Choose a username" required pattern="[A-Za-z0-9]{5,15}" title="5-15 letters or numbers only">
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Enter password" required minlength="6">
+
+                <label for="confirm-password">Confirm Password:</label>
+                <input type="password" id="confirm-password" name="confirm-password" placeholder="Re-enter password" required minlength="6">
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferences</legend>
+                <label>
+                    <input type="checkbox" name="newsletter" checked> Subscribe to Newsletter
+                </label>
+
+                <label for="color">black:</label>
+                <input type="color" id="color" name="color">
+
+                <label for="bio">Eugine Ngare Munene is a dedicated Kiswahili and CRE teacher with a diploma in education from Kagumo Teachers College. Passionate about learning and technology, he combines his teaching expertise with skills in content creation, digital marketing, and full-stack development. He values creativity, adaptability, and delivering impactful results in every project he undertakes.":</label>
+                <textarea id="bio" name="bio" placeholder="Tell us about yourself" rows="4"></textarea>
+            </fieldset>
+
+            <button type="submit">Register</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 HTML5 Demo Page | Designed for Learning</p>
+</footer>
+
+</body>
+</html>
